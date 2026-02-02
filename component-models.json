@@ -212,7 +212,13 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
-      }
+      },
+      {
+          "component": "richtext",
+          "valueType": "string",
+          "name": "description",
+          "label": "Description"
+        }
     ]
   }
 ]
