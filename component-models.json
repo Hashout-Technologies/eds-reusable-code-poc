@@ -214,11 +214,12 @@
         "valueType": "string"
       },
       {
-          "component": "richtext",
+          "component": "reference",
           "valueType": "string",
-          "name": "description",
-          "label": "Description"
-        }
+          "name": "secondimage",
+          "label": "Second Image",
+          "multi": false
+      }
     ]
   }
 ]
