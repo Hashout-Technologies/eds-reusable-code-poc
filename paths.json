@@ -1,10 +1,10 @@
 {
   "mappings": [
-    "/content/eds-reusable-blocks/:/",
-    "/content/eds-reusable-blocks/configuration:/.helix/config.json",
-    "/content/eds-reusable-blocks/metadata:/metadata.json"
+    "/content/eds-reusable-submodule/:/",
+    "/content/eds-reusable-submodule/configuration:/.helix/config.json",
+    "/content/eds-reusable-submodule/metadata:/metadata.json"
   ],
   "includes": [
-    "/content/eds-reusable-blocks/"
+    "/content/eds-reusable-submodule/"
   ]
 }
